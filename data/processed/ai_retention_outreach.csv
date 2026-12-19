@@ -1,0 +1,45 @@
+account_id,plan_tier,current_mrr,churn_probability,risk_signals,recommended_action,email_subject,email_body
+A-cc98bc,Basic,6368.0,0.8281,"low satisfaction score (3.33/5), high product error count (24 errors)",Schedule priority engineering call to resolve errors,Checking in on your DevTools experience,"Hi Alex,
+
+I was reviewing our recent account metrics and noticed your team has bumped into a higher volume of product errors lately. I know how frustrating that can be when you're trying to keep development moving smoothly.
+
+I'd love to connect for a quick call this week and set you up directly with one of our senior engineers to diagnose and clear out these roadblocks. Do you have 15 minutes to chat on Thursday or Friday?
+
+Best regards,
+
+Your Customer Success Team"
+A-a1bbb6,Basic,5572.0,0.7069,"low satisfaction score (3.33/5), high product error count (20 errors)",Schedule priority support call for error resolution,Checking in on your developer experience,"Hi there,
+
+I noticed your team has recently encountered a higher number of system errors, and I want to make sure your development workflows are running smoothly. Your satisfaction is extremely important to us, especially as you get the most out of your Basic plan.
+
+Could we set up a quick 15-minute call this week? I'd love to connect you directly with one of our senior engineers to help troubleshoot those recent errors and ensure everything is optimized for your team.
+
+Let me know what time works best for you.
+
+Best regards,
+
+Customer Success Team"
+A-cab532,Pro,4975.0,0.7982,high product error count (47 errors),Schedule priority engineering call to resolve errors,Quick check-in regarding your DevTools setup,"Hi [Customer Name],
+
+I was reviewing your account recently and noticed your team has encountered a higher volume of product errors (around 47 recently). I know how frustrating unexpected roadblocks can be when you're trying to ship code.
+
+I want to make sure your Pro plan is running smoothly. Would you be open to a quick call this week with one of our senior engineers? They can review your error logs directly and help you get those issues smoothed out.
+
+Let me know what day works best for you.
+
+Best regards,
+
+[Your Name]
+Customer Success Manager"
+A-cb6cc6,Basic,1225.0,0.7935,"low satisfaction score (3.33/5), high product error count (26 errors)",Schedule priority engineering call to resolve errors,Quick check-in regarding your recent experience,"Hi [Customer Name],
+
+I’ve been reviewing your account and noticed your team has encountered a higher number of product errors recently. I know how disruptive this can be to your development workflows, and I want to personally help get things running smoothly.
+
+Could we set up a brief 15-minute call this week? I’d like to connect you directly with a senior engineer to review the error logs and ensure everything is resolved.
+
+Let me know what time works best for you.
+
+Best regards,
+
+[Your Name]
+Customer Success Manager"
